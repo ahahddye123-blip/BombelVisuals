@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "bombelvisuals",
+  "version": "${version}",
+  "name": "BombelVisuals",
+  "description": "Customizable client-side PvP visual effects.",
+  "authors": ["Bombel"],
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.bombel.visuals.BombelVisuals"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
